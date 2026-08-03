@@ -1,0 +1,27 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Modern Gradient for the Graphic -->
+    <linearGradient id="splitGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF" /> <!-- Teal 400 -->
+      <stop offset="100%" stop-color="#0284C7" /> <!-- Sky Blue 600 -->
+    </linearGradient>
+
+    <!-- Deep Blue Gradient for the Second Half -->
+    <linearGradient id="solidGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" /> <!-- Blue 500 -->
+      <stop offset="100%" stop-color="#1E3A8A" /> <!-- Blue 900 -->
+    </linearGradient>
+  </defs>
+
+  <!-- Graphic Mark Centered -->
+  <g transform="translate(5, 0)">
+    <!-- Top Left abstract piece -->
+    <path d="M 40 10 L 10 40 C 0 50 0 65 10 75 L 30 95 L 60 65 C 70 55 70 40 60 30 L 40 10 Z" fill="url(#splitGradient)" />
+    
+    <!-- Bottom Right abstract piece -->
+    <path d="M 90 40 L 60 10 C 50 0 35 0 25 10 L 5 30 L 35 60 C 45 70 60 70 70 60 L 90 40 Z" fill="url(#solidGradient)" />
+    
+    <!-- Center white separating line (The "Split") -->
+    <path d="M 15 85 L 85 15" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>
